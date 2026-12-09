@@ -1,24 +1,36 @@
+
 // @ts-check
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-// https://astro.build/config
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'Languages',
+			components: {
+				Header: './src/components/Header.astro',
+			},
+
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'Coréen',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{
+							autogenerate: {
+								directory: 'coreen',
+							},
+						},
 					],
 				},
 				{
-					label: 'Reference',
-					items: [{ autogenerate: { directory: 'reference' } }],
+					label: 'Arabe',
+					items: [
+						{
+							autogenerate: {
+								directory: 'arabe',
+							},
+						},
+					],
 				},
 			],
 		}),
