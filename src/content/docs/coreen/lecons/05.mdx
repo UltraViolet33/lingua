@@ -1,12 +1,12 @@
-
 ---
 title: "Leçon 5 — Les consonnes ㄷ et ㄹ"
 description: "Découvrir les consonnes ㄷ et ㄹ et les combiner avec les voyelles."
 ---
 
-import { Aside } from '@astrojs/starlight/components';
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-05.js';
+import lesson from '../../../../data/coreen/lessons/05.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Dans cette leçon, nous allons découvrir deux nouvelles consonnes : ㄷ et ㄹ.
 
@@ -115,7 +115,7 @@ Nous étudierons plus précisément ces variations lorsque nous aborderons les c
   L'exercice mélange les 24 syllabes apprises jusqu'à présent.
 </Aside>
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Ce qu'il faut retenir
 

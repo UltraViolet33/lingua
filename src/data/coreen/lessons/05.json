@@ -1,0 +1,38 @@
+{
+  "title": "Leçon 5 — Les consonnes ㄷ et ㄹ",
+  "vowels": ["ㅏ", "ㅓ", "ㅗ", "ㅜ", "ㅡ", "ㅣ"],
+  "words": [
+    { "syllable": "다", "pronunciation": "da" },
+    { "syllable": "더", "pronunciation": "deo" },
+    { "syllable": "도", "pronunciation": "do" },
+    { "syllable": "두", "pronunciation": "du" },
+    { "syllable": "드", "pronunciation": "deu" },
+    { "syllable": "디", "pronunciation": "di" },
+    { "syllable": "라", "pronunciation": "ra" },
+    { "syllable": "러", "pronunciation": "reo" },
+    { "syllable": "로", "pronunciation": "ro" },
+    { "syllable": "루", "pronunciation": "ru" },
+    { "syllable": "르", "pronunciation": "reu" },
+    { "syllable": "리", "pronunciation": "ri" },
+    { "syllable": "다", "pronunciation": "da" },
+    { "syllable": "라", "pronunciation": "ra" },
+    { "syllable": "도", "pronunciation": "do" },
+
+    { "syllable": "도로", "pronunciation": "doro" },
+    { "syllable": "다리", "pronunciation": "dari" },
+    { "syllable": "오리", "pronunciation": "ori" },
+    { "syllable": "머리", "pronunciation": "meori" },
+    { "syllable": "우리", "pronunciation": "uri" },
+    { "syllable": "나라", "pronunciation": "nara" },
+    { "syllable": "라디오", "pronunciation": "radio" },
+    { "syllable": "도리", "pronunciation": "dori" },
+    { "syllable": "누리", "pronunciation": "nuri" },
+    { "syllable": "다도", "pronunciation": "dado" },
+
+    { "syllable": "오디오", "pronunciation": "od io" },
+    { "syllable": "다리미", "pronunciation": "darimi" },
+    { "syllable": "고라니", "pronunciation": "gorani" },
+    { "syllable": "도라지", "pronunciation": "doraji" },
+    { "syllable": "나도리", "pronunciation": "nadori" }
+  ]
+}

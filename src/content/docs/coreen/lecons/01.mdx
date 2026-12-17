@@ -1,12 +1,11 @@
 ---
 title: "Leçon 1 — Les premières voyelles"
 description: "Découvrir et lire les voyelles coréennes ㅏ et ㅓ."
-
-
 ---
 
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-01.js';
+import lesson from '../../../../data/coreen/lessons/01.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
 import { Aside } from '@astrojs/starlight/components';
 
 Bienvenue dans ta première leçon de coréen !
@@ -65,7 +64,7 @@ De la même manière :
   Il n'y a que deux syllabes possibles avec les lettres apprises aujourd'hui. Les répétitions sont volontaires : elles permettent de mémoriser rapidement les formes.
 </Aside>
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 4. Ce qu'il faut retenir
 

@@ -1,0 +1,26 @@
+{
+  "title": "Leçon 2 — Les voyelles ㅗ et ㅜ",
+  "vowels": ["ㅗ", "ㅜ"],
+  "words": [
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" }
+  ]
+}
