@@ -3,9 +3,10 @@ title: "Leçon 2 — Les voyelles ㅗ et ㅜ"
 description: "Apprendre à reconnaître et lire les voyelles coréennes ㅗ et ㅜ."
 ---
 
-import { Aside } from '@astrojs/starlight/components';
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-02.js';
+import lesson from '../../../../data/coreen/lessons/02.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Dans cette deuxième leçon, nous allons découvrir deux nouvelles voyelles du Hangul : ㅗ et ㅜ.
 
@@ -97,7 +98,7 @@ Voici les quatre voyelles que tu connais maintenant :
   Cet exercice reprend les deux syllabes de la première leçon et ajoute les deux nouvelles syllabes.
 </Aside>
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Ce qu'il faut retenir
 

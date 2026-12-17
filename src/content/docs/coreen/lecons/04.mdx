@@ -4,9 +4,10 @@ title: "Leçon 4 — Les consonnes ㄱ et ㄴ"
 description: "Découvrir les consonnes ㄱ et ㄴ et apprendre à les combiner avec les voyelles."
 ---
 
-import { Aside } from '@astrojs/starlight/components';
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-04.js';
+import lesson from '../../../../data/coreen/lessons/04.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Jusqu'à présent, nous avons appris les six voyelles simples du Hangul.
 
@@ -122,7 +123,7 @@ Prenons quelques exemples :
   L'exercice mélange les 12 combinaisons de ㄱ et ㄴ avec les six voyelles apprises.
 </Aside>
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Ce qu'il faut retenir
 

@@ -1,0 +1,38 @@
+{
+  "title": "Leçon 4 — Les consonnes ㄱ et ㄴ",
+  "vowels": ["ㅏ", "ㅓ", "ㅗ", "ㅜ", "ㅡ", "ㅣ"],
+  "words": [
+    { "syllable": "가", "pronunciation": "ga" },
+    { "syllable": "거", "pronunciation": "geo" },
+    { "syllable": "고", "pronunciation": "go" },
+    { "syllable": "구", "pronunciation": "gu" },
+    { "syllable": "그", "pronunciation": "geu" },
+    { "syllable": "기", "pronunciation": "gi" },
+    { "syllable": "나", "pronunciation": "na" },
+    { "syllable": "너", "pronunciation": "neo" },
+    { "syllable": "노", "pronunciation": "no" },
+    { "syllable": "누", "pronunciation": "nu" },
+    { "syllable": "느", "pronunciation": "neu" },
+    { "syllable": "니", "pronunciation": "ni" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "이", "pronunciation": "i" },
+
+    { "syllable": "가구", "pronunciation": "gagu" },
+    { "syllable": "나비", "pronunciation": "nabi" },
+    { "syllable": "고기", "pronunciation": "gogi" },
+    { "syllable": "누나", "pronunciation": "nuna" },
+    { "syllable": "아기", "pronunciation": "agi" },
+    { "syllable": "구두", "pronunciation": "gudu" },
+    { "syllable": "나무", "pronunciation": "namu" },
+    { "syllable": "거기", "pronunciation": "geogi" },
+    { "syllable": "고누", "pronunciation": "gonu" },
+    { "syllable": "오이", "pronunciation": "oi" },
+
+    { "syllable": "고구마", "pronunciation": "goguma" },
+    { "syllable": "가나다", "pronunciation": "ganada" },
+    { "syllable": "나그네", "pronunciation": "nageune" },
+    { "syllable": "고구려", "pronunciation": "goguryeo" },
+    { "syllable": "누나가", "pronunciation": "nunaga" }
+  ]
+}

@@ -5,7 +5,8 @@ description: "Apprendre à lire les voyelles ㅑ, ㅕ, ㅛ et ㅠ à travers des
 ---
 
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-10.js';
+import lesson from '../../../../data/coreen/lessons/10.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
 import { Aside } from '@astrojs/starlight/components';
 
 # Leçon 10 — ㅑ, ㅕ, ㅛ et ㅠ
@@ -36,7 +37,7 @@ Voici une série de 45 mots coréens composés de deux syllabes.
 
 Clique sur un mot pour découvrir sa prononciation. Tu peux également utiliser le bouton général pour afficher ou masquer toutes les prononciations.
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 3. À retenir
 

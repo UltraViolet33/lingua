@@ -4,9 +4,10 @@ title: "Leçon 3 — Les voyelles ㅡ et ㅣ"
 description: "Apprendre à reconnaître et lire les voyelles coréennes ㅡ et ㅣ."
 ---
 
-import { Aside } from '@astrojs/starlight/components';
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-03.js';
+import lesson from '../../../../data/coreen/lessons/03.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Dans cette troisième leçon, nous allons découvrir les deux dernières voyelles simples du Hangul : ㅡ et ㅣ.
 
@@ -100,7 +101,7 @@ Voici leurs blocs syllabiques :
   L'exercice contient les six syllabes étudiées jusqu'à présent, mélangées aléatoirement.
 </Aside>
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Ce qu'il faut retenir
 

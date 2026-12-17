@@ -4,7 +4,9 @@ description: "Apprendre à lire les consonnes coréennes ㅈ et ㅎ et leurs com
 ---
 
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-08.js';
+import lesson from '../../../../data/coreen/lessons/08.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Dans cette leçon, nous découvrons deux nouvelles consonnes : **ㅈ** et **ㅎ**.
 
@@ -53,7 +55,7 @@ Cet exercice reprend toutes les consonnes étudiées depuis la leçon 4 :
 
 Lis chaque syllabe, puis clique dessus pour afficher sa prononciation.
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Bilan
 

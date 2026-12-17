@@ -1,0 +1,26 @@
+{
+  "title": "Leçon 3 — Les voyelles ㅡ et ㅣ",
+  "vowels": ["ㅡ", "ㅣ"],
+  "words": [
+    { "syllable": "으", "pronunciation": "eu" },
+    { "syllable": "이", "pronunciation": "i" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "이", "pronunciation": "i" },
+    { "syllable": "으", "pronunciation": "eu" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "이", "pronunciation": "i" },
+    { "syllable": "어", "pronunciation": "eo" },
+    { "syllable": "으", "pronunciation": "eu" },
+    { "syllable": "아", "pronunciation": "a" },
+    { "syllable": "오", "pronunciation": "o" },
+    { "syllable": "이", "pronunciation": "i" },
+    { "syllable": "우", "pronunciation": "u" },
+    { "syllable": "으", "pronunciation": "eu" },
+    { "syllable": "어", "pronunciation": "eo" }
+  ]
+}

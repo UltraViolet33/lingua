@@ -5,8 +5,9 @@ description: "Apprendre les consonnes ㅅ et ㅇ et lire leurs combinaisons avec
 ---
 
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-07.js';
-
+import lesson from '../../../../data/coreen/lessons/07.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
+import { Aside } from '@astrojs/starlight/components';
 
 Dans cette leçon, tu vas découvrir deux nouvelles consonnes coréennes : ㅅ et ㅇ.
 
@@ -85,7 +86,7 @@ Tu connais maintenant huit consonnes :
 
 Lis les 60 syllabes suivantes à voix haute. Essaie de retrouver leur prononciation sans aide avant de cliquer sur chacune d'elles.
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. À retenir
 

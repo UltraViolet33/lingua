@@ -4,9 +4,9 @@ description: "Apprendre à lire les voyelles coréennes ㅐ et ㅔ et leurs comb
 ---
 
 import SyllableTable from '../../../../components/SyllableTable.astro';
-import { syllables } from '../../../../data/coreen/lecon-09.js';
+import lesson from '../../../../data/coreen/lessons/09.json';
+import { shuffleWords } from '../../../../data/coreen/shuffle.js';
 import { Aside } from '@astrojs/starlight/components';
-
 
 Dans cette leçon, nous découvrons deux nouvelles voyelles : **ㅐ** et **ㅔ**.
 
@@ -55,7 +55,7 @@ Les voyelles ㅐ et ㅔ sont verticales. Elles se placent à droite de la conson
 
 Lis les 60 syllabes suivantes. Clique sur une syllabe pour afficher sa romanisation.
 
-<SyllableTable items={syllables} />
+<SyllableTable items={shuffleWords(lesson.words)} />
 
 ## 5. Bilan
 
