@@ -4,6 +4,9 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
+	site: 'https://ultraviolet33.github.io',
+  	base: '/lingua',
+
 	integrations: [
 		starlight({
 			title: 'Lingua',
