@@ -1,0 +1,81 @@
+---
+title: "Leçon 1 — Les premières voyelles"
+description: "Découvrir et lire les voyelles coréennes ㅏ et ㅓ."
+
+
+---
+
+import SyllableTable from '../../../../components/SyllableTable.astro';
+import { syllables } from '../../../../data/coreen/lecon-01.js';
+import { Aside } from '@astrojs/starlight/components';
+
+Bienvenue dans ta première leçon de coréen !
+
+Aujourd'hui, nous allons apprendre deux voyelles fondamentales de l'alphabet coréen : le Hangul (한글).
+
+## 1. Découvrir les lettres
+
+<div class="letter-grid">
+  <div class="letter-card">
+    <div class="letter">ㅏ</div>
+    **아래 아 — a**
+
+    Se prononce approximativement comme le « a » de *papa*.
+  </div>
+  <div class="letter-card">
+    <div class="letter">ㅓ</div>
+    **어 — eo**
+
+    Son qui n'existe pas exactement en français. Il ressemble approximativement à un « o » ouvert, prononcé sans arrondir les lèvres.
+  </div>
+</div>
+
+Attention : `eo` est une transcription en alphabet latin. Il ne faut pas prononcer les deux lettres séparément.
+
+## 2. Comprendre les blocs syllabiques
+
+En coréen, les lettres ne sont pas simplement écrites les unes à la suite des autres. Elles sont regroupées dans des blocs syllabiques.
+
+Prenons un exemple :
+
+- ㅇ : consonne silencieuse lorsqu'elle se trouve au début d'une syllabe.
+- ㅏ : voyelle « a ».
+
+En les assemblant, nous obtenons :
+
+<blockquote>
+  <div style="font-size: 2.5rem; text-align: center; font-weight: bold;">ㅇ + ㅏ = 아</div>
+  <div style="text-align: center;">a</div>
+</blockquote>
+
+De la même manière :
+
+<blockquote>
+  <div style="font-size: 2.5rem; text-align: center; font-weight: bold;">ㅇ + ㅓ = 어</div>
+  <div style="text-align: center;">eo</div>
+</blockquote>
+
+**À retenir :** ㅇ ne produit aucun son lorsqu'il est placé au début d'une syllabe. Il sert ici à occuper la position de la consonne initiale.
+
+## 3. Exercice de lecture
+
+<Aside type="note">
+  Essaie de lire chaque syllabe à voix haute avant de révéler sa prononciation.
+
+  Il n'y a que deux syllabes possibles avec les lettres apprises aujourd'hui. Les répétitions sont volontaires : elles permettent de mémoriser rapidement les formes.
+</Aside>
+
+<SyllableTable items={syllables} />
+
+## 4. Ce qu'il faut retenir
+
+| Lettre | Transcription | Son approximatif |
+|---|---|---|
+| ㅏ | a | a de papa |
+| ㅓ | eo | o ouvert, sans arrondir les lèvres |
+| ㅇ | - | silencieux en début de syllabe |
+
+**Les deux syllabes à connaître parfaitement :**
+
+- 아 → a
+- 어 → eo

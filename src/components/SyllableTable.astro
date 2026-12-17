@@ -1,0 +1,55 @@
+---
+import "../styles/syllable-table.css";
+
+interface Props {
+  items: {
+    syllable: string;
+    pronunciation: string;
+  }[];
+}
+
+const { items } = Astro.props;
+
+const rows = Array.from({ length: Math.ceil(items.length / 4) }, (_, index) =>
+  items.slice(index * 4, index * 4 + 4),
+);
+---
+
+<div class="syllable-exercise" data-syllable-exercise>
+  <div class="exercise-toolbar">
+    <p>{items.length} syllabes à lire</p>
+    <button type="button" class="global-reveal" data-toggle-all>
+      Tout afficher
+    </button>
+  </div>
+
+  <div class="table-container">
+    <table class="syllable-table" aria-label="Exercice de lecture des syllabes">
+      <tbody>
+        {rows.map((row) => (
+          <tr>
+            {row.map((item) => (
+              <td>
+                <button
+                  type="button"
+                  class="syllable-cell"
+                  data-reveal
+                  aria-expanded="false"
+                >
+                  <span class="hangul">{item.syllable}</span>
+                  <span class="pronunciation" data-answer hidden>
+                    {item.pronunciation}
+                  </span>
+                </button>
+              </td>
+            ))}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  import "../scripts/syllable-table.js";
+</script>
