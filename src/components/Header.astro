@@ -14,7 +14,7 @@ const currentPage = Astro.locals.starlightRoute.id;
 const isKorean = currentPage.startsWith("coreen/");
 const isArabic = currentPage.startsWith("arabe/");
 
-const base = import.meta.env.BASE_URL;
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 ---
 
 <div class="header">
